@@ -14,3 +14,5 @@ https://raw.githubusercontent.com/jespernissen/disposable-maildomain-list/refs/h
 https://raw.githubusercontent.com/micke/valid_email2/refs/heads/main/config/disposable_email_domains.txt
 https://raw.githubusercontent.com/sublime-security/static-files/master/disposable_email_providers.txt
 https://raw.githubusercontent.com/wesbos/burner-email-providers/master/emails.txt
+https://raw.githubusercontent.com/castle/disposable-email-domains/master/disposable-email-domains.txt
+https://raw.githubusercontent.com/Validemailchecker/disposable-email-domains/main/data/domains.txt
