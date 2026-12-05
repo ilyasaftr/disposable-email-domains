@@ -10,6 +10,16 @@ Aggregates disposable-email domain data from multiple upstream sources and publi
 - Last updated: 2026-12-05 09:13 UTC
 <!-- STATS:END -->
 
+<!-- STATS_CHART:START -->
+```mermaid
+xychart-beta
+    title "Domain list sizes"
+    x-axis [Allow, Deny]
+    y-axis "Domains" 0 --> 300000
+    bar [1023, 242031]
+```
+<!-- STATS_CHART:END -->
+
 ## What "lists/" Contains
 
 | Path                 | Format | Description                                      |

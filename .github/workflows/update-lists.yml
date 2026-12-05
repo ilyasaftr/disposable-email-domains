@@ -45,22 +45,43 @@ jobs:
         if: steps.detect.outputs.changed == 'true'
         run: |
           set -euo pipefail
-          deny=$(wc -l < lists/deny.txt)
-          allow=$(wc -l < lists/allow.txt)
+          # NR counts the final record even though generated text files lack a trailing newline.
+          deny=$(awk 'END { print NR }' lists/deny.txt)
+          allow=$(awk 'END { print NR }' lists/allow.txt)
           total=$((deny + allow))
+          chart_max=$deny
+          if [ "$allow" -gt "$chart_max" ]; then chart_max=$allow; fi
+          chart_max=$(( ((chart_max + 99999) / 100000) * 100000 ))
+          if [ "$chart_max" -lt 1000 ]; then chart_max=1000; fi
           ts=$(date -u '+%Y-%m-%d %H:%M UTC')
-          awk -v deny="$deny" -v allow="$allow" -v total="$total" -v ts="$ts" '
-            BEGIN { start="<!-- STATS:START -->"; endm="<!-- STATS:END -->" }
+          awk -v deny="$deny" -v allow="$allow" -v total="$total" -v ts="$ts" -v chart_max="$chart_max" '
+            BEGIN {
+              start="<!-- STATS:START -->"; endm="<!-- STATS:END -->"
+              chart_start="<!-- STATS_CHART:START -->"; chart_end="<!-- STATS_CHART:END -->"
+            }
             {
+              if ($0==chart_start) {
+                print chart_start
+                print "```mermaid"
+                print "xychart-beta"
+                print "    title \"Domain list sizes\""
+                print "    x-axis [Allow, Deny]"
+                print "    y-axis \"Domains\" 0 --> "chart_max
+                print "    bar ["allow", "deny"]"
+                print "```"
+                in_chart=1
+                next
+              }
+              if ($0==chart_end) { print chart_end; in_chart=0; next }
               if ($0==start) { print start; print "- Deny: "deny; print "- Allow: "allow; print "- Total: "total; print "- Last updated: "ts; inside=1; next }
               if ($0==endm)  { print endm; inside=0; next }
-              if (!inside) print
+              if (!inside && !in_chart) print
             }
           ' README.md > README.md.tmp && mv README.md.tmp README.md
 
           echo "### Lists Generated" >> $GITHUB_STEP_SUMMARY
-          echo "- Deny entries: $(wc -l < lists/deny.txt)" >> $GITHUB_STEP_SUMMARY
-          echo "- Allow entries: $(wc -l < lists/allow.txt)" >> $GITHUB_STEP_SUMMARY
+          echo "- Deny entries: $deny" >> $GITHUB_STEP_SUMMARY
+          echo "- Allow entries: $allow" >> $GITHUB_STEP_SUMMARY
 
       - name: Commit and push changes
         if: steps.detect.outputs.changed == 'true'
