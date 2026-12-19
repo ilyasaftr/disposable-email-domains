@@ -42425,6 +42425,7 @@ bsppy9rk.meinto.sbs
 bsps5dec.pentikso.cfd
 bsquochoai.ga
 bsqvkh0f.sogo.click
+bsr4o.anonbox.net
 bsrdf.anonbox.net
 bsrg.com
 bss19.space
@@ -72989,6 +72990,7 @@ elementfx.com
 elementify.com
 elementlounge.com
 elementosdejuicio.com
+elementosvisuais.shop
 elementsofartny.com
 elementsofjoy.org
 elementwell.com
@@ -158653,7 +158655,7 @@ oicar.sld.tw
 oicemail.com
 oiche.xyz
 oicweoman2020.com
-oid sha256:3d88e36796bc49961f3dc8fa9f5b6e84509332347f9b8a70facaeeb60065fafd
+oid sha256:d1606d03ae122e5f8dbe447f7f08cc225c277337e36fe8d64842e27fa09b6d5c
 oid.emlhub.com
 oida.icu
 oidemail.com
@@ -194179,6 +194181,7 @@ site4you.site
 siteadmin.bid
 siteasa.website
 sitebiz.biz
+sitedat1ng.site
 sitefilm10.xyz
 sitegoooroo.com
 siteher.info
@@ -194366,7 +194369,7 @@ siyeu.com
 siyiel.icu
 siyonastudio.com
 sizableonline.info
-size 952166
+size 952574
 size.verywd.com
 sizeconvert.xyz
 sizemc.store
