@@ -4,10 +4,10 @@ Aggregates disposable-email domain data from multiple upstream sources and publi
 
 ## Stats
 <!-- STATS:START -->
-- Deny: 245457
+- Deny: 245467
 - Allow: 1024
-- Total: 246481
-- Last updated: 2026-12-21 23:20 UTC
+- Total: 246491
+- Last updated: 2026-12-22 04:39 UTC
 <!-- STATS:END -->
 
 ## What "lists/" Contains
