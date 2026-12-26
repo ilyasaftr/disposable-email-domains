@@ -42428,7 +42428,6 @@ brxx.pranz233.biz.id
 bryanle.com
 bryanlgx.com
 bryanslist.com
-bryant.edu
 bryantspoint.com
 bryanwatts.com
 brymstonne.org
@@ -133981,6 +133980,7 @@ mail-z.gq
 mail-z.ml
 mail-z.tk
 mail-zone.pp.ua
+mail.06192013.xyz
 mail.0du.win
 mail.0m0.email
 mail.1.medicichoir.org
@@ -145085,6 +145085,7 @@ mjans.com
 mjasodel.ru
 mjbach.com
 mjce.mimimail.me
+mjcloud.biz.id
 mjd.abecekut.site
 mjdfv.com
 mjelearningcenter.com
@@ -159546,7 +159547,7 @@ oicar.sld.tw
 oicemail.com
 oiche.xyz
 oicweoman2020.com
-oid sha256:b77704aacc29e156f5a1be61d5a73d6399e8ce2f381187ea8cf2df1fce8fc93a
+oid sha256:5222cd16f9780b4335c5819d306b664ea638bf44928f6bfbd040a290a7f7bf51
 oid.emlhub.com
 oida.icu
 oidemail.com
@@ -195610,7 +195611,7 @@ siyeu.com
 siyiel.icu
 siyonastudio.com
 sizableonline.info
-size 966197
+size 968298
 size.verywd.com
 sizeconvert.xyz
 sizemc.store
@@ -197937,6 +197938,7 @@ softkey-office.ru
 softlitceg.com
 softmail.site
 softmails.info
+softmailx.xyz
 softnews.su
 softonics.site
 softonix.software
@@ -219456,7 +219458,6 @@ uha.kr
 uhbqsboyg.shop
 uhbvgytfc7.com
 uhcbook.tk
-uhd.edu
 uhds.tk
 uhds.yomail.info
 uhdtv.website
