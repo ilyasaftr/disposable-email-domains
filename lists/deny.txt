@@ -115308,7 +115308,6 @@ jeromebanctel.art
 jeromesam.cat
 jerouter.web.id
 jerq.space
-jerrsha.com
 jerryajones.com
 jerrycham.com
 jerryguides.shop
@@ -160370,7 +160369,7 @@ oicar.sld.tw
 oicemail.com
 oiche.xyz
 oicweoman2020.com
-oid sha256:d87704cee46811928b0afce2dbfdb66a27766498832c5d45b26c60e954961548
+oid sha256:9f2018a96a78c58bceebb72edaf391319e6f6292781d844694021e33aef01f04
 oid.emlhub.com
 oida.icu
 oidemail.com
@@ -196665,7 +196664,7 @@ siyeu.com
 siyiel.icu
 siyonastudio.com
 sizableonline.info
-size 965374
+size 990995
 size.verywd.com
 sizeconvert.xyz
 sizemc.store
@@ -200826,7 +200825,6 @@ spittingup.com
 spitvenom.com
 spk9s.us
 spkr-info.online
-spkron.com
 spkun.org
 spkvariant.ru
 spkvaruant.ru
@@ -214883,7 +214881,6 @@ tomthen.org.ua
 tomtomhaitran.online
 tomurner.xyz
 tomvix.online
-tomvle.com
 tomvnet.uk
 tomx.de
 tomymailpost.com
@@ -233807,6 +233804,7 @@ winginus.xyz
 wingiris.bond
 wingivory.cyou
 wingkeen.cyou
+wingkeen38.bond
 wingkobabat.buzz
 winglin.ccwu.cc
 wingmaple.bond
@@ -233831,6 +233829,7 @@ wingvivid.cyou
 wingwarm.bond
 wingwheat98.bond
 wingwillow.cyou
+wingwise.bond
 wingybubble.icu
 wingzesty.bond
 winhqcasino.net
